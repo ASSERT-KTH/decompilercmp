@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the corresponding paper below.
+type: software
+title: decompilercmp
+repository-code: https://github.com/ASSERT-KTH/decompilercmp
+authors:
+- family-names: Harrand
+  given-names: Nicolas
+- family-names: Soto-Valero
+  given-names: César
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: article
+  title: Java decompiler diversity and its application to meta-decompilation
+  authors:
+  - family-names: Harrand
+    given-names: Nicolas
+  - family-names: Soto-Valero
+    given-names: César
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2020
+  journal: Journal of Systems and Software
+  doi: 10.1016/j.jss.2020.110645
+  url: https://arxiv.org/abs/2005.11315
+  identifiers:
+  - type: other
+    value: arXiv:2005.11315
+references:
+- type: conference-paper
+  title: The strengths and behavioral quirks of Java bytecode decompilers
+  authors:
+  - family-names: Harrand
+    given-names: Nicolas
+  - family-names: Soto-Valero
+    given-names: César
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2019
+  collection-title: Proceedings - 19th IEEE International Working Conference on Source Code Analysis and Manipulation, SCAM 2019
+  doi: 10.1109/SCAM.2019.00019
+  url: https://arxiv.org/abs/1908.06895
+  identifiers:
+  - type: other
+    value: arXiv:1908.06895
